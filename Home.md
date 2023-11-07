@@ -12,6 +12,7 @@
   - [Add a Favicon](https://github.com/michaelneuper/hugo-texify3/wiki/Advanced-Usage#add-a-favicon)
 - [Features](https://github.com/michaelneuper/hugo-texify3/wiki/Features)
   - [Comments](https://github.com/michaelneuper/hugo-texify3/wiki/Features#comments)
+  - [Emoji](https://github.com/michaelneuper/hugo-texify3/wiki/Features#emoji)
   - [Mathematical Typesetting](https://github.com/michaelneuper/hugo-texify3/wiki/Features#mathematical-typesetting)
   - [Social Sharing Buttons](https://github.com/michaelneuper/hugo-texify3/wiki/Features#social-sharing-buttons)
   - [Buy Me a Coffee Widget](https://github.com/michaelneuper/hugo-texify3/wiki/Features#buy-me-a-coffee-widget)
