@@ -35,6 +35,8 @@ To create a new post, run the following command anywhere in your hugo project:
 hugo new posts/POST_NAME.md
 ```
 
-This will create a new file called `POST_NAME.md` in the `/content/posts/` directory.
+Replace `POST_NAME` with the name of your post. This will create a new file called `POST_NAME.md` in the `/content/posts/` directory.
 
 Write your post in this file and customise the parameters to your liking.
+
+Posts are written in markdown, you can find a markdown syntax guide [here](https://michaelneuper.github.io/hugo-texify3/posts/markdown-syntax/).
