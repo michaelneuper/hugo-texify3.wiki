@@ -21,13 +21,13 @@ cp themes/hugo-texify3/exampleSite/config.toml .
 This will copy the `config.toml` file from the example site to your site. 
 Feel free to play around with parameters in this file to customise the site to your liking.
 
-## Creating Your Homepage
+## Create Your Homepage
 
 Create a file called `_index.md` in the root of the `/content/` directory in your site.
 
 This will be the homepage to your site.
 
-## Creating New Posts
+## Create New Posts
 
 To create a new post, run the following command anywhere in your hugo project:
 
