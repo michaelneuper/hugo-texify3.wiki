@@ -1,20 +1,20 @@
-All features are enabled by default in the example site, but you can disable the features you don't want to use in your `config.toml`.
+All features are enabled by default in the example site, but you can disable the features you don't want to use in your `hugo.toml`.
 
 ## Comments
 
-You can use any comment engine you want, in the example site I use [giscus](https://giscus.app/). Follow the steps of whatever comment engine you would like to use and add the script to `[params.commentEngine]` in your `config.toml`.
+You can use any comment engine you want, in the example site I use [giscus](https://giscus.app/). Follow the steps of whatever comment engine you would like to use and add the script to `[params.commentEngine]` in your `hugo.toml`.
 
 ## Mathematical Typesetting
 
 Texify3 uses [KaTeX](https://katex.org/) to render math equations, which is much faster than something like [MathJax](https://www.mathjax.org/) (see comparison [here](https://www.intmath.com/cg5/katex-mathjax-comparison.php)). Additionally, the KaTeX scripts are hosted locally, making it even faster.
 
-Math is enabled globally by default, you can disable this behaviour by setting `math = false` in your `config.toml`.
+Math is enabled globally by default, you can disable this behaviour by setting `math = false` in your `hugo.toml`.
 
 Then you can set `math: true` on an ad hoc basis in the frontmatter of every post you would like to enable math for.
 
 ## Social Sharing Buttons
 
-Enable/disable the sharing buttons you like to appear on a post in your `config.toml`, e.g.
+Enable/disable the sharing buttons you like to appear on a post in your `hugo.toml`, e.g.
 
 ```toml
 [params.sharingbuttons]
@@ -32,7 +32,7 @@ telegram = false
 
 Create a Buy Me a Coffee Website Widget from [this page](https://www.buymeacoffee.com/app/button-and-graphics). 
 
-Copy and paste the widget in the `code` variable in your `config.toml` like this:
+Copy and paste the widget in the `code` variable in your `hugo.toml` like this:
 
 ```html
 [params.buymeacoffee]
@@ -56,7 +56,7 @@ If you would like to disable the widget, set the `code` variable to an empty str
 
 ## Google Analytics
 
-Follow [these](https://support.google.com/analytics/answer/9539598?hl=en) steps to get your Google tag ID, and set the `googleAnalytics` variable in `config.toml` to it.
+Follow [these](https://support.google.com/analytics/answer/9539598?hl=en) steps to get your Google tag ID, and set the `googleAnalytics` variable in `hugo.toml` to it.
 
 ## PostCSS
 
