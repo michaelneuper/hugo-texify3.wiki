@@ -4,9 +4,9 @@
 
 Create a `.css` anywhere in the `/static/` directory, ideally you should create a subdirectory called `css/` to store all your css files.
 
-In your `config.toml` file, find the `customCSS` property and add the path to your file to the array.
+In your `hugo.toml` file, find the `customCSS` property and add the path to your file to the array.
 
-For example, if we created two files called `styles.css` and `vars.css` in `/static/css/`, our `config.toml` file would have this:
+For example, if we created two files called `styles.css` and `vars.css` in `/static/css/`, our `hugo.toml` file would have this:
 
 ```toml
 customCSS = ["css/styles.css", "css/vars.css"]
@@ -36,6 +36,6 @@ Then add `css/syntax.css` to your `customCSS` property.
 
 The steps for using custom javascript are basically the same as the steps for creating custom css.
 
-Create a `.js` anywhere in the `/static/` directory, ideally in a subdirectory called `js/`. Then add the path to your javascript file in the `customJS` property in your `config.toml`.
+Create a `.js` anywhere in the `/static/` directory, ideally in a subdirectory called `js/`. Then add the path to your javascript file in the `customJS` property in your `hugo.toml`.
 
 ## Add a Favicon
