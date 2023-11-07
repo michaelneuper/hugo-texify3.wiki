@@ -15,10 +15,10 @@ git submodule add https://github.com/michaelneuper/hugo-texify3.git themes/hugo-
 Create a basic configuration for your site by running:
 
 ```shell
-cp themes/hugo-texify3/exampleSite/config.toml .
+cp themes/hugo-texify3/exampleSite/hugo.toml .
 ```
 
-This will copy the `config.toml` file from the example site to your site. 
+This will copy the `hugo.toml` file from the example site to your site. 
 Feel free to play around with parameters in this file to customise the site to your liking.
 
 ## Create Your Homepage
