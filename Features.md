@@ -4,6 +4,10 @@ All features are enabled by default in the example site, but you can disable the
 
 You can use any comment engine you want, in the example site I use [giscus](https://giscus.app/). Follow the steps of whatever comment engine you would like to use and add the script to `[params.commentEngine]` in your `hugo.toml`.
 
+## Emoji
+
+Emoji are disabled by default. You can enable then globally by setting `enableEmoji = true` in your `hugo.toml` or you can enable them ad hoc per post by setting `enableEmoji: true` in the frontmatter of your post.
+
 ## Mathematical Typesetting
 
 Texify3 uses [KaTeX](https://katex.org/) to render math equations, which is much faster than something like [MathJax](https://www.mathjax.org/) (see comparison [here](https://www.intmath.com/cg5/katex-mathjax-comparison.php)). Additionally, the KaTeX scripts are hosted locally, making it even faster.
