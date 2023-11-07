@@ -39,3 +39,5 @@ The steps for using custom javascript are basically the same as the steps for cr
 Create a `.js` anywhere in the `/static/` directory, ideally in a subdirectory called `js/`. Then add the path to your javascript file in the `customJS` property in your `hugo.toml`.
 
 ## Add a Favicon
+
+Generate a favicon from an image, emoji or text from [here](https://favicon.io/) then place everything in `/static/images/`.
