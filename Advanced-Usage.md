@@ -1,3 +1,25 @@
+## Typography
+
+### Root Font Size
+
+You can adjust the base font size of the site with `rootFontSize` in your `hugo.toml`:
+
+```toml
+[params]
+rootFontSize = "105%"
+```
+
+This scales all text proportionally. The default is `"100%"`.
+
+### CJK Emphasis with Dots
+
+When `emphasisWithDots = true` is set (the default), bold text wrapping CJK characters is rendered with dot-style emphasis instead of bold weight — a common typographic convention in Chinese, Japanese, and Korean typography. This has no effect on non-CJK text.
+
+```toml
+[params]
+emphasisWithDots = true
+```
+
 ## Custom CSS
 
 ### Custom Styles
@@ -17,7 +39,7 @@ customCSS = ["css/styles.css", "css/vars.css"]
 If you would like to use another color scheme instead of gruvbox, follow these steps:
 
 1. Create a custom css file as outlined above
-2. Go to the `hugo-texify3` theme and copy the code inside `/assets/sass/gruvbox.sass`
+2. Go to the `hugo-texify3` theme and copy the code inside `/assets/sass/gruvbox.scss`
 3. Paste this code inside your custom css file and redefine each color to fit your needs
 
 Additionally, you might want to change the color scheme for code highlighting as well.
